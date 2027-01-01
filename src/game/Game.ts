@@ -323,8 +323,7 @@ export class Game {
       const titleCamera = cameraFor({ x: first.posicion.x, y: first.posicion.y + 25 }, this.canvas.width, this.canvas.height, this.data.mundo);
       this.world.render(context, titlePlayer, titleCamera, this.time, ZERO_LEVELS, []);
     } else if (this.scene === "exterior") {
-      const lookAhead = this.player.direction === "up" ? -70 : this.player.direction === "down" ? 70 : 0;
-      const camera = cameraFor({ x: this.player.x, y: this.player.y + lookAhead }, this.canvas.width, this.canvas.height, this.data.mundo);
+      const camera = cameraFor(this.player, this.canvas.width, this.canvas.height, this.data.mundo);
       this.world.render(context, this.player, camera, this.time, levels, this.particles);
     } else if (this.currentHouse) {
       renderInterior(context, this.currentHouse, this.player, this.time, levels, this.particles);
