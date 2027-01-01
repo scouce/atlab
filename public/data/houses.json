@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "demo": true,
+  "mundo": {
+    "ancho": 1920,
+    "alto": 1080
+  },
+  "houses": [
+    {
+      "id": "casa-cero",
+      "nombreTrack": "La última luz",
+      "posicion": { "x": 1320, "y": 440 },
+      "audio": {
+        "tipo": "procedural",
+        "semilla": 41,
+        "bpm": 76,
+        "root": 50,
+        "scale": [0, 3, 5, 7, 10],
+        "demo": true
+      },
+      "artwork": {
+        "tipo": "generativo",
+        "semilla": 73,
+        "demo": true
+      },
+      "letra": {
+        "lineas": [
+          "Dejé la puerta abierta",
+          "para que volviera el sol.",
+          "La carretera guardaba",
+          "nuestro nombre en susurros.",
+          "Y tú llegaste con la noche",
+          "hecha de otros horizontes."
+        ],
+        "demo": true
+      },
+      "color": "#e76f51",
+      "bonus": {
+        "tipo": "texto",
+        "titulo": "Postal del desierto",
+        "contenido": "DEMO · Una postal sonora provisional para la primera memoria del viaje.",
+        "demo": true
+      }
+    }
+  ]
+}
